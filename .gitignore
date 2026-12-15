@@ -1,0 +1,13 @@
+# 中身の情報 (タスク・メール・案件名・壁紙の画像) は上げない
+cache_*.json
+mail/
+history.jsonl
+last_run.json
+_made.txt
+error.log
+*.png
+*.jpg
+*.bak_*
+__pycache__/
+daily_stats.json
+daily_stats.tmp
